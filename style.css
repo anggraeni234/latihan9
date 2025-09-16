@@ -1,0 +1,64 @@
+body {
+    font-size: 15pt;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #64ACD6;
+  color: white;
+}
+body {
+    font-size: 15pt;
+}
+
+.header, .footer {
+    background: #395592;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    min-height: 400px;
+}
+
+.sidebar {
+    background: #fff;
+    width: 25%;
+    padding: 15px;
+}
+
+.content {
+    background: skyblue;
+    flex: 1;
+    padding: 15px;
+}
+
+.kotak {
+    background: #fff;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px solid #E8E4E4;
+}
+
+.sidebar a {
+    background: #93B3CF;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px solid #FFFAEB;
+    display: block;
+    text-decoration: none;
+    color:  black;
+}
