@@ -50,6 +50,7 @@ body {
     margin-bottom: 15px;
     text-align: center;
     border: 1px solid #E8E4E4;
+    border-radius:10px 10px 10px 10px
 }
 
 .sidebar a {
@@ -61,4 +62,5 @@ body {
     display: block;
     text-decoration: none;
     color:  black;
+    border-radius:10px 10px 10px 10px
 }
